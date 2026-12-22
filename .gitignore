@@ -4,6 +4,15 @@ mygo_windows_*.syso
 /mayoi
 /cmd/mayoi/mayoi
 *.test
+
+# The AUR package's build tree, its packages and its downloaded sources
+# (aur/PKGBUILD).
+/aur/src/
+/aur/pkg/
+/aur/*.pkg.tar*
+/aur/*.tar.gz
+/aur/*.so
+
 /.agents/
 /.claude/worktrees/
 /.qoder/worktrees/

@@ -69,7 +69,11 @@ package() {
   install -dm755 "$pkgdir/usr/bin"
   ln -s /usr/lib/mayoi/mayoi "$pkgdir/usr/bin/mayoi"
 
+  # The icon, where icon lookups find it: GTK3 skips hicolor icons whose
+  # only size is 1024x1024 under a custom icon theme, while pixmaps is
+  # searched at any size, as the mayoi-bin package of the binaries does.
   install -Dm644 resources/icon.png "$pkgdir/usr/share/icons/hicolor/1024x1024/apps/mayoi.png"
+  install -Dm644 resources/icon.png "$pkgdir/usr/share/pixmaps/mayoi.png"
 
   # The desktop file mygo build writes on Linux, from mygo.json's name,
   # linux section and file associations, with StartupWMClass so the window

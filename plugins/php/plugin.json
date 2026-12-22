@@ -1,0 +1,17 @@
+{
+  "name": "php",
+  "displayName": "PHP",
+  "version": "1.0.0",
+  "description": "Go to Definition, hovers, completions and problems in PHP files, with Phpactor",
+  "enabled": false,
+  "contributes": {
+    "settings": {
+      "path": { "type": "string", "default": "phpactor", "description": "The Phpactor program, by name or path" }
+    },
+    "languageServers": [
+      { "id": "php.server", "languages": ["php", "phtml"], "command": "${settings.path}",
+        "args": ["--no-interaction", "language-server"],
+        "install": "composer global require phpactor/phpactor" }
+    ]
+  }
+}

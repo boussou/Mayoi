@@ -12,6 +12,14 @@ mygo_windows_*.syso
 /aur/*.pkg.tar*
 /aur/*.tar.gz
 /aur/*.so
+/aur/.git/
+
+
+# The mayoi-php package's build tree and its packages (aur-php/PKGBUILD).
+/aur-php/src/
+/aur-php/pkg/
+/aur-php/*.pkg.tar*
+/aur-php/.git/
 
 /.agents/
 /.claude/worktrees/

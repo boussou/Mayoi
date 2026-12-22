@@ -42,10 +42,10 @@ On Windows, `~` is `%USERPROFILE%`. With `MAYOI_DATA_DIR` set, these folders are
 Mayoi comes with plugins of its own: **Word Count** (the words and reading time of a Markdown or text file, in the
 status bar), **TODOs** (the folder's TODO, FIXME and HACK comments, in the sidebar), and the language servers of
 **Go** (`gopls`), **TypeScript** (`typescript-language-server`, for JavaScript too), **Python** (`basedpyright`),
-**Rust** (`rust-analyzer`) and **C/C++** (`clangd`). They start off; turn them on on the **Plugins** page of the
-settings window, or with `"enabled": true` in their settings. A file of a language whose server is off offers
-**Turn On**, once, when its program is installed, and says how to install it when it is not. Each server's `path`
-setting names its program, by name or path, when it is not on the path.
+**Rust** (`rust-analyzer`), **C/C++** (`clangd`) and **PHP** (`phpactor`). They start off; turn them on on the
+**Plugins** page of the settings window, or with `"enabled": true` in their settings. A file of a language whose
+server is off offers **Turn On**, once, when its program is installed, and says how to install it when it is not. Each
+server's `path` setting names its program, by name or path, when it is not on the path.
 
 TypeScript's server needs a TypeScript 5 or 6 in the folder's `node_modules`, or its `tsserverPath` setting naming a
 `tsserver.js`. TypeScript 7 has no `tsserver.js` but a server of its own: set `path` to `tsc` or `tsrs`, which then run with

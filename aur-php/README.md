@@ -19,4 +19,10 @@ makepkg --printsrcinfo > .SRCINFO   # after changing the PKGBUILD
 makepkg -si                          # builds and installs the meta-package
 ```
 
+Both dependencies live in the AUR, not the official repositories, so plain
+`makepkg -si` cannot install them: build and install with an AUR helper, as
+`yay -S mayoi-php` does, or install `phpactor` and a `mayoi` new enough to
+carry `plugins/php` first. The lower bound on `mayoi` holds until the
+release that adds the plugin is out.
+
 Submit it as its own AUR repository, `mayoi-php`, the way `aur/` is `mayoi`'s.

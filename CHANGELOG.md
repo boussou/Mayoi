@@ -9,6 +9,7 @@ needs a `## <version>` section here, or its build fails.
 - Clicking a code completion other than the last one in the list no longer crashes Mayoi.
 - Arch Linux users can install Mayoi from the AUR: `aur/PKGBUILD` builds it from source, and pacman delivers its updates.
 - PHP files gain Go to Definition, hovers, completions and problems from the PHP plugin, which runs Phpactor.
+- The `mayoi-php` AUR package brings PHP language support to Arch Linux, with phpactor.
 
 ## 0.23.12
 
